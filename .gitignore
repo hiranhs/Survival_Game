@@ -112,3 +112,59 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local study notes and recovery backups
+/Cursed_Island_Code_Study_Guide.pdf
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/_TerrainAutoUpgrade/
+/Assets/_TerrainAutoUpgrade.meta
+
+# Local editor utility scripts and test audio files
+/Assets/LastSignal/Scripts/Editor/
+/Assets/LastSignal/Scripts/Editor.meta
+/Assets/Audio/normalfoot.cs
+/Assets/Audio/normalfoot.cs.meta
+/Assets/1.mp3
+/Assets/1.mp3.meta
+/Assets/2.mp3
+/Assets/2.mp3.meta
+
+# Large third-party 3D asset packs & pre-rendered media (distributed in full project archive)
+/Assets/Adventure_Character/
+/Assets/Adventure_Character.meta
+/Assets/Cabin/
+/Assets/Cabin.meta
+/Assets/Cursed Priest/
+/Assets/Cursed Priest.meta
+/Assets/Must Items/
+/Assets/Must Items.meta
+/Assets/TOWER EQUIPMENT/
+/Assets/TOWER EQUIPMENT.meta
+/Assets/TemplesKor/
+/Assets/TemplesKor.meta
+/Assets/TerrainDemoScene_HDRP/
+/Assets/TerrainDemoScene_HDRP.meta
+/Assets/Video Scens/
+/Assets/Video Scens.meta
+/Assets/battery/
+/Assets/battery.meta
+/Assets/campfire/
+/Assets/campfire.meta
+/Assets/decaying-prison-cell-interior/
+/Assets/decaying-prison-cell-interior.meta
+/Assets/fire-axe/
+/Assets/fire-axe.meta
+/Assets/lighter/
+/Assets/lighter.meta
+/Assets/meat/
+/Assets/meat.meta
+/Assets/plane crash/
+/Assets/plane crash.meta
+/Assets/rabbit/
+/Assets/rabbit.meta
+/Assets/radio tower/
+/Assets/radio tower.meta
+/Assets/torch/
+/Assets/torch.meta
+
